@@ -4,8 +4,8 @@
 
 **Author:** Raphael Sarkodie  
 **Work type:** Master of Science in Cybersecurity capstone thesis, American Public University System (May 2026)  
-**Status:** Completed thesis; unpublished, non-peer-reviewed manuscript  
-**Public release:** Research overview only — the full manuscript is not posted in this repository.
+**Status:** Completed thesis (May 2026), publicly released on Zenodo (December 2026); not peer-reviewed  
+**Public release:** Research overview here; complete thesis available on Zenodo at [DOI: 10.5281/zenodo.25591082](https://doi.org/10.5281/zenodo.25591082).
 
 ## Research overview
 
@@ -49,9 +49,15 @@ This is **academic research and a proposed operational framework**, not proof of
 
 ## Access and publication status
 
-This page is a public research summary. The complete 104-page thesis/manuscript has **not** been posted here. A separately hosted preprint may be linked in the future following a review of citations, publishing rights, journal preprint requirements, and any material that should not be disclosed.
+This page is a public research summary, not a replacement for the complete thesis. The full master’s thesis is publicly deposited on [Zenodo](https://doi.org/10.5281/zenodo.25591082).
 
-**The manuscript has not been published as a peer-reviewed journal article.**
+**The manuscript is publicly available as a master’s thesis on Zenodo; it has not been published as a peer-reviewed journal article.**
+
+## Citation
+
+SARKODIE, R. (2026). *Digital Forensics, Moral Responsibility, and Faith-Based Institutions: An Interdisciplinary Framework for Ethical Cyber Incident Response.* Zenodo. [https://doi.org/10.5281/zenodo.25591082](https://doi.org/10.5281/zenodo.25591082)
+
+[Read the complete master’s thesis on Zenodo](https://doi.org/10.5281/zenodo.25591082)
 
 ## Portfolio
 
