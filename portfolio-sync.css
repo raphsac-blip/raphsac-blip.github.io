@@ -1,0 +1,16 @@
+/* Read-only public GitHub status panels; matches the existing portfolio palette. */
+.github-live{margin-top:17px;padding:15px 17px;border:1px solid var(--line,#263950);border-radius:12px;background:rgba(16,30,49,.7);color:var(--text,#edf5ff);font-size:.9rem;line-height:1.55}
+.github-live-label{color:var(--accent,#60c6ee);text-transform:uppercase;font-size:.72rem;letter-spacing:.09em;font-weight:750;margin-bottom:7px}
+.github-live-status{font-weight:700;color:var(--text,#edf5ff)}
+.github-live-progress{color:var(--muted,#a7b8cb);margin-top:4px}
+.github-live-activity{font-size:.83rem;margin-top:12px;color:var(--muted,#a7b8cb)}
+.github-live-muted,.github-live-note{font-size:.85rem;color:var(--muted,#a7b8cb);margin:6px 0}
+.github-live-link{color:var(--accent,#60c6ee);text-decoration:underline;text-underline-offset:3px}
+.github-live-link:hover{color:#dcf6ff}
+.github-live-subhead{font-weight:700;color:var(--text,#edf5ff);margin-top:15px}
+.github-live-milestones,.github-live-docs{margin:8px 0 12px;padding-left:22px}
+.github-live-milestones li,.github-live-docs li{color:var(--muted,#a7b8cb);margin:5px 0}
+.github-live-footer{font-size:.84rem;margin-top:10px}
+.card .github-live{font-size:.83rem;margin-top:14px;padding:12px;border-radius:10px}
+.card .github-live-label{font-size:.65rem}
+.card .github-live-activity{font-size:.78rem}
